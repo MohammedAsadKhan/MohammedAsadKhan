@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="68" viewBox="0 0 520 68" role="img" aria-label="Mohammed Asad Khan">
+<style>
+text{font:700 44px 'Segoe UI',Arial,sans-serif;letter-spacing:-1px;fill:#a44908}
+@media(prefers-color-scheme:dark){text{fill:#ffb45c}}
+@media(prefers-reduced-motion:no-preference){
+rect{animation:reveal 1.35s cubic-bezier(.24,.64,.32,1) both}
+@keyframes reveal{from{width:0}to{width:520px}}
+}
+</style>
+<defs><clipPath id="mask"><rect width="520" height="68"/></clipPath></defs>
+<text x="260" y="49" text-anchor="middle" clip-path="url(#mask)">Mohammed Asad Khan</text>
+</svg>
+
